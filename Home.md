@@ -11,10 +11,10 @@ Every Feature Article and Photo Essay gets assigned a Digital Object Identifier 
 
 `10.21690/foge/[YYYY].[Volume#].[Article#][Type: 'f' or 'p']`
 
-- `YYYY` is the four digit year of the publication
-- `Volume#` is the volume number.  FOCUS typically produces one volume per year.
-- `Article#` is the instance number of a publication of the given type (Feature Article of Photo Essay) within the current volume.  So, if this is the third Feature Article in the volume, then this value would be a 3.
-- `Type` is a single character string indicating whether this is a Feature Article (`f`) or a Photo Essay (`p`).
+- `[YYYY]` is the four digit year of the publication
+- `[Volume#]` is the volume number.  FOCUS typically produces one volume per year.
+- `[Article#]` is the instance number of a publication of the given type (Feature Article of Photo Essay) within the current volume.  So, if this is the third Feature Article in the volume, then this value would be a 3.
+- `[Type]` is a single character string indicating whether this is a Feature Article (`f`) or a Photo Essay (`p`).
 
 ## Miscellaneous Tasks
 
